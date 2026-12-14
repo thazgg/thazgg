@@ -18,7 +18,7 @@
 
 ## About Me
 
-I'm **Leviclo**, a Data Science & Computer Science student at **Ho Chi Minh City University of Industry and Trade (HUIT)**, based in Ho Chi Minh City, Vietnam.
+I'm **Thang**, a Data Science & Computer Science student at **Ho Chi Minh City University of Industry and Trade (HUIT)**, based in Ho Chi Minh City, Vietnam.
 
 I enjoy turning raw data and algorithms into practical software—focusing on clean logic, efficient data structures, and reliable database systems rather than just classroom demos. My current interests include **data analysis, backend development, and applied machine learning**.
 

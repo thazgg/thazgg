@@ -62,8 +62,7 @@ I am actively looking for internship opportunities where I can contribute, learn
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=thazgg&hide_border=true&ring=F97316&fire=F97316&currStreakLabel=F97316" alt="GitHub Streak" />
   <br />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=thazgg&bg_color=ffffff&color=2563eb&line=3b82f6&point=1d4ed8&area=true&hide_border=true" alt="GitHub Activity Graph" />
-</div>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=thazgg&theme=github-compact&bg_color=ffffff&color=2563eb&line=3b82f6&point=1d4ed8&area=true&hide_border=true" alt="GitHub Activity Graph" />
 
 ## Currently Seeking
 

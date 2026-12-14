@@ -12,20 +12,16 @@
     <!-- [LINK CÁ NHÂN - PROFILE VIEWS]: Thay 'thazgg' bằng username GitHub của bạn để đếm lượt xem profile -->
     <img src="https://komarev.com/ghpvc/?username=thazgg&label=PROFILE%20VIEWS&color=2563eb&style=flat-square" alt="Profile Views" />
 
-    <!-- [LINK CÁ NHÂN - PORTFOLIO]: Thay URL trang web cá nhân/Vercel của bạn vào href="..." -->
-    <a href="[https://your-portfolio.vercel.app](https://vercel.com/epcoc-quyet-thang)" target="_blank">
-      <img src="https://img.shields.io/badge/PORTFOLIO-0f172a?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
-    </a>
-
-    <!-- [LINK CÁ NHÂN - LINKEDIN]: Thay URL trang LinkedIn cá nhân của bạn vào href="..." -->
-    <a href="[https://www.linkedin.com/in/your-linkedin-username](https://www.linkedin.com/in/th%E1%BA%AFng-nguy%E1%BB%85n-1b3254437/)" target="_blank">
-      <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-
-    <!-- [LINK CÁ NHÂN - EMAIL]: Thay địa chỉ email của bạn sau chữ mailto: -->
-    <a href="mailto:thangnguyen482007@gmail.com">
-      <img src="https://img.shields.io/badge/EMAIL-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-    </a>
+  <img src="https://komarev.com/ghpvc/?username=thazgg&label=PROFILE%20VIEWS&color=2563eb&style=flat-square" alt="Profile Views" />
+  <a href="https://vercel.com/epcoc-quyet-thang" target="_blank">
+    <img src="https://img.shields.io/badge/PORTFOLIO-0f172a?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/th%E1%BA%AFng-nguy%E1%BB%85n-1b325443" target="_blank">
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:thangnguyen482007@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+  </a>
   </p>
 
   <!-- [THÔNG TIN CÁ NHÂN - TYPING EFFECT]: Sửa các cụm từ chạy chữ ở tham số lines=... (dùng dấu + thay cho dấu cách, dấu ; để ngăn cách các dòng) -->

@@ -75,17 +75,5 @@ I'm open to:
 - Open-source collaboration
 - Teams building useful products where I can learn while contributing
 
-## Contact
-
-<div align="center">
-  <p>
-    <a href="https://your-portfolio.vercel.app" target="_blank">Portfolio</a> ·
-    <a href="https://www.linkedin.com/in/your-linkedin-username" target="_blank">LinkedIn</a> ·
-    <a href="mailto:thangnguyen482007@gmail.com">Email</a> ·
-    <a href="https://orcid.org/0000-0000-0000-0000" target="_blank">ORCID</a>
-  </p>
-
-  <p><sub>Still building. Still learning. Still leveling up.</sub></p>
-</div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:60a5fa,100:6b7280&height=120&section=footer" width="100%" alt="Footer Banner" />

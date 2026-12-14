@@ -13,12 +13,12 @@
     <img src="https://komarev.com/ghpvc/?username=thazgg&label=PROFILE%20VIEWS&color=2563eb&style=flat-square" alt="Profile Views" />
 
     <!-- [LINK CÁ NHÂN - PORTFOLIO]: Thay URL trang web cá nhân/Vercel của bạn vào href="..." -->
-    <a href="https://your-portfolio.vercel.app" target="_blank">
+    <a href="[https://your-portfolio.vercel.app](https://vercel.com/epcoc-quyet-thang)" target="_blank">
       <img src="https://img.shields.io/badge/PORTFOLIO-0f172a?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
     </a>
 
     <!-- [LINK CÁ NHÂN - LINKEDIN]: Thay URL trang LinkedIn cá nhân của bạn vào href="..." -->
-    <a href="https://www.linkedin.com/in/your-linkedin-username" target="_blank">
+    <a href="[https://www.linkedin.com/in/your-linkedin-username](https://www.linkedin.com/in/th%E1%BA%AFng-nguy%E1%BB%85n-1b3254437/)" target="_blank">
       <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
 

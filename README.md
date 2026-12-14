@@ -8,7 +8,7 @@
 
   <p>
   <img src="https://komarev.com/ghpvc/?username=thazgg&label=PROFILE%20VIEWS&color=2563eb&style=flat-square" alt="Profile Views" />
-  <a href="https://vercel.com/epcoc-quyet-thang" target="_blank">
+  <a href="https://vercel.com/thazgg" target="_blank">
     <img src="https://img.shields.io/badge/PORTFOLIO-0f172a?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/th%E1%BA%AFng-nguy%E1%BB%85n-1b325443" target="_blank">
@@ -74,6 +74,5 @@ I'm open to:
 - Backend or full-stack positions
 - Open-source collaboration
 - Teams building useful products where I can learn while contributing
-
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:60a5fa,100:6b7280&height=120&section=footer" width="100%" alt="Footer Banner" />

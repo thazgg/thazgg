@@ -36,9 +36,11 @@ I am actively looking for internship opportunities where I can contribute, learn
 ## Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,cs,ts,py,fastapi,react,dotnet&perline=7" alt="Tech Stack Row 1" />
+  <!-- Hàng 1: C, C++, C#, JS, Python -->
+  <img src="https://skillicons.dev/icons?i=c,cpp,cs,js,py&perline=5" alt="Tech Stack Row 1" />
   <br />
-  <img src="https://skillicons.dev/icons?i=flutter,docker,git,cloudflare,firebase,kafka,mongodb,postgres,prisma&perline=9" alt="Tech Stack Row 2" />
+  <!-- Hàng 2: SQL (MySQL), HTML, CSS, Git, .NET -->
+  <img src="https://skillicons.dev/icons?i=mysql,html,css,git,dotnet&perline=5" alt="Tech Stack Row 2" />
 </div>
 
 ## Highlights

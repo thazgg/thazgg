@@ -6,7 +6,7 @@
   <br />
 
   <!-- [THÔNG TIN CÁ NHÂN]: Chỉnh lại câu tagline giới thiệu ngắn của bạn -->
-  <p><strong>3rd-year CS student from Vietnam learning by building real things.</strong></p>
+  <p><strong>2rd-year CS student from Vietnam learning by building real things.</strong></p>
 
   <p>
   <img src="https://komarev.com/ghpvc/?username=thazgg&label=PROFILE%20VIEWS&color=2563eb&style=flat-square" alt="Profile Views" />

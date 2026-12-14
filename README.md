@@ -9,9 +9,6 @@
   <p><strong>3rd-year CS student from Vietnam learning by building real things.</strong></p>
 
   <p>
-    <!-- [LINK CÁ NHÂN - PROFILE VIEWS]: Thay 'thazgg' bằng username GitHub của bạn để đếm lượt xem profile -->
-    <img src="https://komarev.com/ghpvc/?username=thazgg&label=PROFILE%20VIEWS&color=2563eb&style=flat-square" alt="Profile Views" />
-
   <img src="https://komarev.com/ghpvc/?username=thazgg&label=PROFILE%20VIEWS&color=2563eb&style=flat-square" alt="Profile Views" />
   <a href="https://vercel.com/epcoc-quyet-thang" target="_blank">
     <img src="https://img.shields.io/badge/PORTFOLIO-0f172a?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
@@ -22,7 +19,7 @@
   <a href="mailto:thangnguyen482007@gmail.com">
     <img src="https://img.shields.io/badge/EMAIL-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  </p>
+</p>
 
   <!-- [THÔNG TIN CÁ NHÂN - TYPING EFFECT]: Sửa các cụm từ chạy chữ ở tham số lines=... (dùng dấu + thay cho dấu cách, dấu ; để ngăn cách các dòng) -->
   <a href="https://git.io/typing-svg">
